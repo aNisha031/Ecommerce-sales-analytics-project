@@ -42,37 +42,35 @@ The project follows an end-to-end data analytics workflow, starting from data pr
 
 
 
+\### Programming Language
+
 \- Python
 
-&#x20; - Pandas
-
-&#x20; - NumPy
 
 
+\### Python Libraries
+
+\- Pandas
+
+\- NumPy
+
+
+
+\### Database
 
 \- SQL
 
-&#x20; - Data querying
-
-&#x20; - Business analysis
-
-&#x20; - KPI calculations
 
 
+\### Visualization Tool
 
 \- Power BI
 
-&#x20; - Interactive dashboards
-
-&#x20; - Data visualization
-
-&#x20; - Business reporting
 
 
+\### Version Control
 
 \- Git \& GitHub
-
-
 
 \---
 
@@ -215,6 +213,4 @@ Ecommerce-sales-analytics-project/
 \- Implement automated reporting pipelines.
 
 \- Integrate advanced analytics techniques.
-
-
 
